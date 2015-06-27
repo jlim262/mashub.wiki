@@ -80,6 +80,8 @@ Pyke introduces a form of Logic Programming (inspired by Prolog) to the Python c
 .NET business rule engine and application logic framework
 * http://cylonjs.com/
 Next generation robotics framework with support for 36 different platforms
+* http://www.oracle.com/technetwork/articles/java/cruz-gpio-2295970.html
+Java ME 8 + Raspberry Pi + Sensors = IoT World (Part 1)
 
 ## CEP/Rule/Decision platforms
 
