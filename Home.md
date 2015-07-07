@@ -41,6 +41,9 @@ Connected dongles and base station
 * https://www.particle.io/
 Particle offers a suite of hardware and software tools to help you
 prototype, scale, and manage your Internet of Things products.
+* http://pi4j.com/
+Raspberry Pi Java Library
+
 
 ## Specializing in home automation
 
