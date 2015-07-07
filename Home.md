@@ -41,8 +41,6 @@ Connected dongles and base station
 * https://www.particle.io/
 Particle offers a suite of hardware and software tools to help you
 prototype, scale, and manage your Internet of Things products.
-* http://pi4j.com/
-Raspberry Pi Java Library
 
 
 ## Specializing in home automation
@@ -85,6 +83,8 @@ Pyke introduces a form of Logic Programming (inspired by Prolog) to the Python c
 Next generation robotics framework with support for 36 different platforms
 * http://www.oracle.com/technetwork/articles/java/cruz-gpio-2295970.html
 Java ME 8 + Raspberry Pi + Sensors = IoT World (Part 1)
+* http://pi4j.com/
+Raspberry Pi Java Library
 
 ## CEP/Rule/Decision platforms
 
